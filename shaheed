@@ -1,0 +1,3 @@
+sentence = "life is like riding bicycle to keep balance you must keep moving"
+print([tuple(sentence.split()[i:i+2]) for i in 
+range(len(sentence.split())-1)])
